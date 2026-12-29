@@ -113,7 +113,7 @@ st.markdown(
     """
     <div class="banner">
         <h1>HCL Capital Trust | AI-Powered Credit Risk Intelligence</h1>
-        <p>Enterprise Credit Underwriting, Default Screening & Continuous Risk Scoring Prototype</p>
+        <p>Academic Capstone Decision-Support Prototype — Not Production-Ready (Current ROC-AUC: 0.5888 | R²: 0.1267)</p>
     </div>
     """,
     unsafe_allow_html=True,
@@ -198,10 +198,11 @@ if page == "1. Executive Overview":
         )
         st.plotly_chart(fig, use_container_width=True)
 
-    st.info(
-        "**Portfolio Insights:** Roughly 1 in 5 loans (19.74%) default, creating a 4.06:1 class imbalance. "
-        "Class-weighted **Logistic Regression (Balanced)** maximizes default-class recall (53.70%) and F1 (0.3343), "
-        "while **Linear Regression** leads continuous risk scoring (R² = 0.1267, RMSE = 11.66)."
+    st.warning(
+        "**Model Readiness Notice:** These models are **not production-ready** (`ROC-AUC = 0.5888`, `R² = 0.1267`, below target benchmarks) "
+        "and are strictly an educational decision-support prototype. Roughly 1 in 5 loans (19.74%) default (4.06:1 imbalance). "
+        "Class-weighted **Logistic Regression (Balanced)** maximizes default recall (53.70%) and F1 (0.3343), "
+        "while **Linear Regression** leads continuous scoring (R² = 0.1267, RMSE = 11.66)."
     )
 
 
