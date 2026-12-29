@@ -1,0 +1,64 @@
+{
+  "total_cleaned_rows": 5465,
+  "default_count": 1079,
+  "non_default_count": 4386,
+  "default_rate_pct": 19.74,
+  "imbalance_ratio_neg_to_pos": 4.06,
+  "credit_risk_score_stats": {
+    "mean": 42.57,
+    "std": 12.17,
+    "min": 1.53,
+    "max": 84.1,
+    "skew": 0.019
+  },
+  "segment_default_rates_pct": {
+    "employment_type": {
+      "Unemployed": 29.74,
+      "Self-Employed": 19.31,
+      "Retired": 18.68,
+      "Salaried": 18.65
+    },
+    "region": {
+      "East": 21.59,
+      "Central": 19.78,
+      "West": 19.58,
+      "South": 19.07,
+      "North": 18.72
+    },
+    "application_channel": {
+      "Branch": 20.36,
+      "Mobile App": 20.23,
+      "Online": 20.04,
+      "Agent": 18.37
+    }
+  },
+  "top_abs_corr_with_credit_risk_score": {
+    "previous_default_flag": 0.173,
+    "debt_to_income_ratio": 0.145,
+    "credit_score": -0.13,
+    "annual_income": -0.088,
+    "late_payments_last_12m": 0.037,
+    "num_credit_inquiries_last_6m": 0.033
+  },
+  "skewness": {
+    "age": 0.029,
+    "years_employed": 0.413,
+    "annual_income": 0.178,
+    "credit_score": 0.021,
+    "existing_loans_count": 0.861,
+    "loan_amount_requested": 0.259,
+    "loan_term_months": 0.907,
+    "interest_rate": 0.149,
+    "debt_to_income_ratio": 0.121,
+    "num_credit_inquiries_last_6m": 0.777,
+    "late_payments_last_12m": 1.083,
+    "collateral_value": 0.296,
+    "num_dependents": 0.964,
+    "account_tenure_years": 0.337,
+    "previous_default_flag": 2.294,
+    "macroeconomic_index": -0.036,
+    "credit_risk_score": 0.019,
+    "loan_default": 1.521,
+    "days_since_reference": -0.005
+  }
+}

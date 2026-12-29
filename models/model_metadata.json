@@ -1,0 +1,77 @@
+{
+  "best_classifier_name": "Logistic Regression (Balanced)",
+  "rf_tuned_params": {
+    "class_weight": "balanced",
+    "max_depth": 6,
+    "n_estimators": 300
+  },
+  "rf_tuned_cv_f1": 0.2739,
+  "best_classifier_test_metrics": {
+    "Accuracy": 0.5773,
+    "Precision": 0.2427,
+    "Recall": 0.537,
+    "F1": 0.3343,
+    "ROC-AUC": 0.5888,
+    "PR-AUC": 0.2708
+  },
+  "best_regressor_name": "Linear Regression",
+  "rf_reg_tuned_params": {
+    "max_depth": 6,
+    "n_estimators": 300
+  },
+  "rf_reg_tuned_cv_r2": 0.0624,
+  "best_regressor_test_metrics": {
+    "R2": 0.1267,
+    "RMSE": 11.6561,
+    "MAE": 9.3925
+  },
+  "cv_and_robustness": {
+    "cv_f1_scores": [
+      0.3354,
+      0.3709,
+      0.3508,
+      0.3501,
+      0.3436
+    ],
+    "cv_f1_mean": 0.3502,
+    "cv_f1_std": 0.0118,
+    "seed_robustness_f1": {
+      "seed_1": 0.3819,
+      "seed_2": 0.3553,
+      "seed_3": 0.3425
+    },
+    "seed_f1_min": 0.3425,
+    "seed_f1_max": 0.3819
+  },
+  "learning_curve": {
+    "train_sizes": [
+      699,
+      1398,
+      2098,
+      2797,
+      3497
+    ],
+    "train_f1_mean": [
+      0.4006,
+      0.3824,
+      0.3698,
+      0.378,
+      0.3848
+    ],
+    "val_f1_mean": [
+      0.3359,
+      0.3435,
+      0.3495,
+      0.3571,
+      0.3617
+    ]
+  },
+  "top_pdp_feature": "income_per_dependent",
+  "stretch_targets": {
+    "clf_accuracy_target": 0.84,
+    "clf_roc_auc_target": 0.8,
+    "clf_recall_target": 0.65,
+    "reg_r2_target": 0.72,
+    "reg_rmse_target": 9.0
+  }
+}
